@@ -1,6 +1,6 @@
 [tools]
 java = "temurin-25"
-maven = "3.10.2"
+maven = "3.10.3"
 
 [settings]
 lockfile = true

@@ -16,13 +16,13 @@ import org.testcontainers.rabbitmq.RabbitMQContainer;
 @Testcontainers
 public class TestcontainersConfig {
     @Container
-    MailpitContainer mailpit = new MailpitContainer("axllent/mailpit:v1.34");
+    MailpitContainer mailpit = new MailpitContainer("axllent/mailpit:v1.35");
 
     @Container
     static RabbitMQContainer rabbitmq = new RabbitMQContainer(parse("rabbitmq:4-management"));
 
     @Container
-    static LgtmStackContainer lgtm = new LgtmStackContainer(parse("grafana/otel-lgtm:0.41.2"));
+    static LgtmStackContainer lgtm = new LgtmStackContainer(parse("grafana/otel-lgtm:0.43.0"));
 
     @Bean
     @ServiceConnection
